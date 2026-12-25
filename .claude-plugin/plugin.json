@@ -1,0 +1,21 @@
+{
+  "name": "hud-board",
+  "version": "2.1.0",
+  "description": "Claude Code 终端全中文右侧 HUD 看板：本对话、全部对话两个页签，跨窗口实时感知。只读本机对话记录，不联网、不耗额度。",
+  "author": {
+    "name": "chenzhengrun123",
+    "url": "https://github.com/chenzhengrun123"
+  },
+  "homepage": "https://github.com/chenzhengrun123/hud-board",
+  "repository": "https://github.com/chenzhengrun123/hud-board",
+  "license": "MIT",
+  "keywords": [
+    "claude-code",
+    "claude-code-plugin",
+    "hud",
+    "dashboard",
+    "usage",
+    "chinese"
+  ],
+  "types": "./types/index.d.ts"
+}
